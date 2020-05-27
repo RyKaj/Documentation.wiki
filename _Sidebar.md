@@ -1,2 +1,4 @@
-* Test 1
-* Test 2
+* Agile
+* Infrastruture Design Pattern
+* Software Deisgn Pattern
+* DevOps
